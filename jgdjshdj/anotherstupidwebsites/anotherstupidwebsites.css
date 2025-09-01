@@ -1,0 +1,41 @@
+#div
+{
+    background-color: rgb(0, 0, 0);
+    font-family: Arial, Helvetica, sans-serif;
+    font-variant:small-caps ;   
+    color: white;
+    height: 575px;
+    width: 500px;
+    text-align: center;
+    border-radius: 15px;
+    margin: 20px;
+}
+#lorem
+{
+    font-size: small;
+    font-family: sans-serif;
+}
+#button
+{
+    background-color: rgb(72, 104, 247);
+    border-radius: 5px;
+    border-style: solid;
+    border-color: white;
+}
+#b
+{
+    background-color: rgb(72, 104, 247);
+    border-radius: 5px;
+    border-style: double;
+    border-color: white; 
+}
+#b:hover
+{
+ background-color: rgb(7, 5, 131);
+}
+#button:hover{
+    background-color: rgb(7, 5, 131);
+}
+#thumbs_up{
+    border-radius: 10px;
+}

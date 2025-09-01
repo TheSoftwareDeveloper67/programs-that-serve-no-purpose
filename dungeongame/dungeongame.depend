@@ -1,0 +1,11 @@
+# depslib dependency file v1.0
+1754761267 source:c:\users\user\desktop\python\ ngjhvghghyhk;tnglthj\test.cpp
+	<iostream>
+	<conio.h>
+
+1754862179 source:c:\users\user\desktop\python\dungeongame\main.cpp
+	<iostream>
+	<conio.h>
+	<string>
+	<math.h>
+

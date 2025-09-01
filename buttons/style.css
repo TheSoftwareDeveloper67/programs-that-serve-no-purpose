@@ -1,0 +1,28 @@
+.button
+{
+ background-color: aqua;
+ border: solid;
+ border-radius: 5px;
+ margin: 20px;
+}
+.button:hover
+{
+    background-color: blue;
+}
+#main
+{
+    text-align: center;
+    height: 200px;
+    width: 200px;
+    background-image: linear-gradient(to right, aqua,red);
+    border-radius: 20px;
+}
+.display
+{
+    font-family: sans-serif;
+    color: white;
+}
+.display:hover
+{
+    color: black ;
+}

@@ -1,0 +1,6 @@
+# depslib dependency file v1.0
+1754930589 source:c:\users\user\desktop\python\ofstreamtest\main.cpp
+	<iostream>
+	<fstream>
+	<string>
+
